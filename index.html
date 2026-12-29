@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101513">
+    <meta name="description" content="Welcome to the universe of Interplanétaire.">
+    <title>Interplanétaire — Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="index.html" aria-label="Interplanétaire_ezo, accueil">Interplanétaire_ezo</a>
+        <nav class="main-nav" aria-label="Navigation principale">
+            <a class="active" href="index.html" aria-current="page">Home</a>
+            <a href="portfoliopage.html">Portfolio</a>
+            <a href="apropos.html">About</a>
+            <a href="commissions.html">Commissions</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cover-art" aria-label="Vidéo de couverture">
+            <video class="cover-video" autoplay muted loop playsinline preload="auto" aria-label="Bannière vidéo Interplanétaire">
+                <source src="Images/Light-Bannière_home.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge les vidéos HTML5.
+            </video>
+        </section>
+
+        <section class="intro section-wrap">
+            <div class="intro-copy">
+                <p class="eyebrow">About me</p>
+                <h2>Enzo.G</h2>
+                <p>15-France-He/him</p>
+                <p>Multidisciplinary artist (video producer, 3D generalist, game writer / director / designer, 2D artist, etc.)</p>
+                <p>Hi I'm Enzo.G alias Interplanétaire_ezo</p>
+                <p>Maybe you know me from the Mascot Massacre renders or from other creators.</p>
+                <p>Or perhaps from my games, especially the one currently in production at Interssacre Games, where I serve as director.</p>
+                <p>I've been passionate about horror and psychology since I was a kid. Mob Entertainment's Poppy Playtime really got me into gaming and led me to 3D.</p>
+                <p>Today, I create content through commissions, by developing my own video games and creating content for my account.</p>
+                <p>I'm always trying to innovate and stand out by creating work that reflects current trends and people's interests, while offering an escape from today's world and drawing attention to its problems.</p>
+                <a class="text-link" href="apropos.html">En savoir plus <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="portrait-column">
+                <div class="portrait-placeholder">
+                    <img src="Images/PP_sawyer.png" alt="Portrait de Sawyer">
+                </div>
+                <p class="portrait-caption">Blender / Unreal Engine 5 / Krita / After Effects / Photoshop /Adobe Audition 
+            </div>
+        </section>
+
+        <section class="full-width-banner" aria-label="Bannière PlayerintheGel">
+            <img src="Images/bannièrePlayerintheGel%20-%20Player%20part.png" alt="Personnage tombant dans une scène sombre de PlayerintheGel" loading="lazy">
+            <div class="full-width-banner-copy">
+                <p>Ashes, ashes; I’ll reduce you to ashes<br>Karma will bring you down to the ground<br>Betrayal is futile; facing the consequences will be much more complicated… for you</p>
+            </div>
+        </section>
+
+        <section class="section-wrap">
+            <p class="texte-centre">More SOON ^^</p>
+        </section>
+    </main>
+
+    <footer class="contact-band" id="contact">
+        <div class="contact-heading">
+            <p class="eyebrow">You have a project ? </p>
+            <h2>Contact me :)
+        </div>
+        <form class="contact-form" action="mailto:enzo.gibon@hotmail.comype="text/plain">
+            <label>Ton nom<input name="nom" type="text" placeholder="Comment tu t'appelles ?" required></label>
+            <label>Ton adresse e-mail<input name="email" type="email" placeholder="toi@exemple.fr" required></label>
+            <label>Ton message<textarea name="message" rows="3" placeholder="Raconte-moi..."></textarea></label>
+            <button class="button button-light" type="submit">Envoyer le message <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="footer-bottom"><span>© Interplanétaire</span><a href="contact.html">Retrouve-moi sur les réseaux ↗</a></div>
+    </footer>
+    <script src="language.js"></script>
+</body>
+</html>
